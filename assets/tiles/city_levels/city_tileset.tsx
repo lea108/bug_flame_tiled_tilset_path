@@ -5,9 +5,9 @@
   <image source="../../images/city_levels/tile1.png" width="16" height="16"/>
  </tile>
  <tile id="1">
-  <image source="../../images/tile2.png" width="16" height="16"/>
+  <image source="../../images/city_levels/tile2.png" width="16" height="16"/>
  </tile>
  <tile id="2">
-  <image source="../../images/tile3.png" width="16" height="16"/>
+  <image source="../../images/city_levels/tile3.png" width="16" height="16"/>
  </tile>
 </tileset>
